@@ -530,7 +530,8 @@ ol.pasos--cuatro li { text-align: left; }
 .projects-section { background: var(--papel); }
 .projects-cap { background: var(--blanco); }
 .projects-desc { margin-bottom: var(--s-lg); }
-.projects-capabilities { margin-bottom: 0; }
+.projects-capabilities { margin-bottom: 0; grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .projects-capabilities { grid-template-columns: 1fr; } }
 .projects-bridge { font-style: italic; }
 
 @media (max-width: 768px) {

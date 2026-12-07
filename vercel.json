@@ -20,7 +20,7 @@
           "value": "ingenieria.metrik.com.co"
         }
       ],
-      "destination": "/pe",
+      "destination": "/co",
       "permanent": false
     },
     {
@@ -88,6 +88,16 @@
         }
       ],
       "destination": "/ingenieria/co"
+    },
+    {
+      "source": "/co.md",
+      "has": [
+        {
+          "type": "host",
+          "value": "ingenieria.metrik.com.co"
+        }
+      ],
+      "destination": "/ingenieria/co.md"
     }
   ],
   "headers": [
@@ -106,6 +116,24 @@
         {
           "key": "X-Robots-Tag",
           "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
         }
       ]
     }

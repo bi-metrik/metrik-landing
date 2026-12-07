@@ -1,12 +1,12 @@
 # MéTRIK
 
-> MéTRIK (METRIK IA S.A.S., NIT 902.079.601-9, Bogotá, Colombia) es una consultora colombiana. Ordena y automatiza un flujo de trabajo a la vez (Clarity), consulta listas restrictivas para SARLAFT y SAGRILAFT (Valida) y hace planos de fabricación y montaje (Engineering). Todo queda funcionando en su plataforma, MéTRIK ONE. Página actualizada en diciembre de 2026.
+> MéTRIK (METRIK IA S.A.S., NIT 902.079.601-9, Bogotá, Colombia) es una consultora colombiana. Ordena y automatiza un flujo de trabajo a la vez (Clarity), consulta listas restrictivas para SARLAFT y SAGRILAFT (Valida) y elabora la documentación técnica de fabricación y montaje, de los planos de taller al dossier de calidad (Engineering). Todo queda funcionando en su plataforma, MéTRIK ONE. Página actualizada en diciembre de 2026.
 
 ## MéTRIK: automatización y rediseño de procesos con IA para empresas en Colombia
 
 - Página: https://metrik.com.co/
 - Qué es: una consultora colombiana que ordena y automatiza flujos de trabajo de empresas, con IA y sobre su propia plataforma, MéTRIK ONE. La fundó Mauricio Moreno. Trabaja con empresas en Colombia.
-- Cuatro servicios: Clarity (rediseño y automatización de un flujo de trabajo a la vez, se cotiza por flujo), Valida (consulta de listas restrictivas para SARLAFT y SAGRILAFT, con reporte en PDF auditable; desde $150.000 al mes más IVA, en un paquete de 1.000 consultas al mes, a diciembre de 2026), Engineering (planos de fabricación y montaje y dossier de calidad de obra, se cotiza por proyecto) y MéTRIK ONE (la plataforma donde queda funcionando lo que hacen; suscripción a software en la nube, con los primeros meses incluidos con Clarity).
+- Cuatro servicios: Clarity (rediseño y automatización de un flujo de trabajo a la vez, se cotiza por flujo), Valida (consulta de listas restrictivas para SARLAFT y SAGRILAFT, con reporte en PDF auditable; desde $150.000 al mes más IVA, en un paquete de 1.000 consultas al mes, a diciembre de 2026), Engineering (documentación técnica de fabricación y montaje: planos de taller y de montaje, procedimientos, planos récord y dossier de calidad, se cotiza por proyecto) y MéTRIK ONE (la plataforma donde queda funcionando lo que hacen; suscripción a software en la nube, con los primeros meses incluidos con Clarity).
 - Enlaces: https://metrik.com.co/clarity · https://valida.metrik.com.co/ · https://ingenieria.metrik.com.co/co · https://metrik.com.co/operamos-one
 - ¿MéTRIK es un software contable o un ERP? No. MéTRIK ONE llega hasta el resultado operativo: margen, utilidad y caja. La contabilidad, los impuestos y las declaraciones los sigue llevando el contador de la empresa con su sistema.
 - Países: Colombia.
@@ -23,18 +23,19 @@
 - Plazos: la fecha de entrega depende del flujo y queda escrita en la propuesta. No hay un plazo general publicado.
 - Lo que no es: no es software contable ni ERP, no incluye desarrollo a la medida y un informe solo no cuenta como entrega. Clarity se presta hoy en Colombia.
 
-## MéTRIK Engineering: planos de fabricación y montaje en Colombia
+## MéTRIK Engineering: documentación técnica de fabricación y montaje en Colombia
 
 - Página: https://ingenieria.metrik.com.co/co
-- Qué es: servicio de planos de fabricación y montaje para estructura metálica, muebles y exhibición, maquinaria y equipos, en Colombia. También arma el dossier de calidad de obra.
-- Para quién: contratistas de obra con estructura metálica que deben entregar planos de taller y dossier a la interventoría, empresas metalmecánicas que fabrican para otros, fabricantes de muebles y exhibición, y fabricantes de maquinaria y equipos.
-- Qué entrega en planos: plano general con índice, planos de cada conjunto y pieza (despiece) con marca de pieza y cotas desde el borde, detalle de soldaduras y de uniones atornilladas con lista de pernos, lista de materiales y consolidado de compra, plan de corte de lámina y de perfiles y tubos, y planos de montaje.
-- Qué entrega en el dossier de calidad: el dossier organizado según las normas que exija el contrato del cliente, borradores de los procedimientos de soldadura (WPS), memoria de pesos, planos récord y trazabilidad de documentos. Los certificados de material, las calificaciones de soldadores y los ensayos los aporta el cliente, porque los emiten terceros.
-- Formatos: PDF, DXF y STEP. No se entrega el archivo nativo del programa de modelado ni código de máquina (G-code).
+- Qué es: MéTRIK Engineering elabora la documentación técnica que un contrato de fabricación y montaje le exige al fabricante en Colombia, de los planos de taller al dossier de calidad. El fabricante se dedica a fabricar y montar; la documentación la elabora MéTRIK con la información de su taller, y el fabricante la aprueba.
+- Documentos que elabora, en tres momentos. Antes de fabricar: reporte de inconsistencias de los planos de diseño, planos de taller y de montaje, lista de materiales con pesos teóricos, plan de corte y lista de compra en medidas comerciales. Para que aprueben el inicio: procedimiento de fabricación, procedimiento de pintura, procedimiento de montaje, plan de inspección y ensayo y borradores de los procedimientos de soldadura (WPS). Para cobrar y entregar: memoria de pesos y cuantificación de obra, planos récord, dossier de calidad y manual de mantenimiento de la protección anticorrosiva.
+- Para quién: la empresa que ganó un contrato o tiene un pedido y debe entregar la documentación técnica, pero no tiene un equipo de diseño de planta o lo tiene copado. Casos de uso de los planos: estructura metálica de obra, muebles y exhibición, maquinaria y equipos.
+- Qué entrega en planos: plano general con los conjuntos marcados e índice de planos; planos de cada conjunto, subconjunto y pieza con cotas tomadas desde el borde; detalle de soldadura y de uniones; lista de materiales y consolidado de compra en medidas comerciales; plan de corte de lámina para láser o plasma CNC; y planos de montaje.
+- Qué entrega en el dossier de calidad: cada certificado y cada registro atado a la pieza que le corresponde, con índice. Los certificados de material, las calificaciones de soldadores, los informes de ensayos y los registros de taller los aporta el cliente, porque los emiten su taller o terceros.
+- Formatos: PDF, DXF y STEP. No se entrega el archivo nativo del modelo.
 - Cómo se cotiza: por proyecto, con valor fijo más IVA y factura electrónica de METRIK IA S.A.S. No hay tarifa publicada. Para cotizar se envía por WhatsApp el diseño (planos, bocetos, fotos o modelo 3D), las medidas, el material, el número aproximado de piezas y conjuntos, el tipo de uniones, las normas que exige el contrato y la fecha en que se necesita.
-- Plazos: cada proyecto lleva su fecha de entrega escrita en la cotización. No hay un plazo general publicado.
+- Plazos: se trabaja para la fecha que necesita el cliente. La fecha queda escrita en la cotización, junto con lo que el cliente debe entregar para cumplirla. Si la fecha no es posible, se le dice antes de cotizar.
 - Ajustes: están incluidos los necesarios para que los planos coincidan con el diseño y con las medidas de obra que entregó el cliente. Un cambio de diseño, de medidas ya entregadas o de cantidad de piezas se cotiza aparte.
-- Lo que no hace: no va a obra a tomar medidas, no hace diseño ni cálculo estructural, no fabrica ni monta. Responde por que los planos coincidan con el diseño recibido, no por ese diseño. Los planos de taller no llevan firma de ingeniero matriculado. MéTRIK no certifica el cumplimiento de ninguna norma ni califica procedimientos.
+- Lo que no hace: no va a obra a tomar medidas, no hace diseño ni cálculo estructural, no fabrica ni monta. No califica soldadores ni procedimientos, no hace ensayos y no elabora los planes de seguridad y salud en el trabajo, de manejo ambiental ni de izaje. Responde por que los planos coincidan con el diseño recibido, no por ese diseño. En el rótulo MéTRIK aparece como quien elaboró los planos de taller. MéTRIK no está certificada en normas de soldadura.
 
 ## Contacto
 

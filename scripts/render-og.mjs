@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Renderiza una tarjeta Open Graph (1200x630) desde su artboard HTML.
- * Sin argumentos: assets/og/metrik-og.png desde scripts/og-fuente.html.
+ * Sin argumentos: assets/og/metrik-og-v2.png desde scripts/og-fuente.html.
  * Con argumentos: node scripts/render-og.mjs <fuente.html> <salida.png>
  *
  * Es la imagen que ven WhatsApp y LinkedIn al pegar el enlace. Si cambia el
@@ -26,7 +26,7 @@ const CHROME = process.env.CHROME_BIN
 const PORT = 9335
 const PROFILE = `${process.env.TMPDIR || '/tmp'}/metrik-og-profile`
 const FUENTE = resolve(DIR, process.argv[2] || 'scripts/og-fuente.html')
-const SALIDA = resolve(DIR, process.argv[3] || 'assets/og/metrik-og.png')
+const SALIDA = resolve(DIR, process.argv[3] || 'assets/og/metrik-og-v2.png')
 
 const sleep = ms => new Promise(r => setTimeout(r, ms))
 

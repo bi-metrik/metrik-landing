@@ -113,7 +113,7 @@ Gerencia
 
 ### Un valor fijo, conocido antes de arrancar.
 
-- Valor fijo por proyecto, más IVA, escrito en la cotización.
+- Valor fijo por proyecto, más impuestos, escrito en la cotización.
 - Factura electrónica de METRIK IA S.A.S.
 - Cumples con la documentación que exige tu contrato sin ampliar tu equipo.
 
@@ -191,7 +191,7 @@ Si falta algo, te lo decimos en el primer mensaje.
 
 Cómo se cobra
 
-Valor fijo por proyecto, más IVA, con factura electrónica de METRIK IA S.A.S. (NIT 902.079.601-9 ). Anticipo para arrancar y saldo por entregas, según la cotización.
+Valor fijo por proyecto, más impuestos, con factura electrónica de METRIK IA S.A.S. (NIT 902.079.601-9 ). Anticipo para arrancar y saldo por entregas, según la cotización.
 
 Enviar mi proyecto por WhatsApp Respuestas cortas
 
@@ -207,7 +207,7 @@ MéTRIK Engineering hace planos de taller, de fabricación y de montaje para est
 
 ### ¿Cuánto cuestan los planos de fabricación?
 
-No publicamos tarifa. Se cotiza por proyecto, con valor fijo más IVA, según el número de piezas y conjuntos, el material y los documentos que deba llevar.
+No publicamos tarifa. Se cotiza por proyecto, con valor fijo más impuestos, según el número de piezas y conjuntos, el material y los documentos que deba llevar.
 
 ### ¿En cuánto tiempo entregan?
 

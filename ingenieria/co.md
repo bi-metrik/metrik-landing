@@ -1,4 +1,4 @@
-# MéTRIK Engineering — Documentación técnica de fabricación y montaje en Colombia
+# MéTRIK Engineering — Documentación técnica de fabricación y montaje en Latinoamérica
 
 > Hacemos la documentación técnica que un contrato de fabricación y montaje le exige al fabricante: planos de taller y de montaje, lista de materiales, procedimientos, planos récord y dossier de calidad. Se cotiza por proyecto: escríbenos por WhatsApp con el diseño y las medidas.
 
@@ -6,7 +6,7 @@ Página: https://ingenieria.metrik.com.co/co
 Actualizada: 2026-12-07
 Empresa: METRIK IA S.A.S., NIT 902.079.601-9, Bogotá, Colombia
 
-## Documentación técnica de fabricación y montaje: de los planos de taller al dossier de calidad. Colombia. Ganaste el contrato. La documentación la hacemos nosotros.
+## Documentación técnica de fabricación y montaje: de los planos de taller al dossier de calidad. Latinoamérica. Ganaste el contrato. La documentación la hacemos nosotros.
 
 Planos de taller y de montaje, lista de materiales, procedimientos, planos récord y el dossier de calidad que te exige el contrato. **Dedícate a lo que sabes hacer bien, fabricar y montar, y suelta lo que más tiempo te quita.**
 
@@ -199,7 +199,7 @@ Enviar mi proyecto por WhatsApp Respuestas cortas
 
 ### ¿Quién me hace la documentación técnica que exige un contrato de fabricación y montaje?
 
-MéTRIK Engineering elabora la documentación técnica que un contrato de fabricación y montaje le exige al fabricante en Colombia: planos de taller y de montaje, lista de materiales con pesos, procedimientos de fabricación, pintura y montaje, plan de inspección y ensayo, memoria de pesos, planos récord y dossier de calidad. No hace el cálculo estructural, no califica soldadores ni procedimientos y no hace ensayos. Se cotiza por proyecto, por WhatsApp.
+MéTRIK Engineering elabora la documentación técnica que un contrato de fabricación y montaje le exige al fabricante en Latinoamérica: planos de taller y de montaje, lista de materiales con pesos, procedimientos de fabricación, pintura y montaje, plan de inspección y ensayo, memoria de pesos, planos récord y dossier de calidad. No hace el cálculo estructural, no califica soldadores ni procedimientos y no hace ensayos. Se cotiza por proyecto, por WhatsApp.
 
 ### ¿Quién hace planos de taller de estructura metálica en Colombia?
 

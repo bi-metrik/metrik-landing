@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 /**
- * Renderiza assets/og/metrik-og.png (1200x630) desde scripts/og-fuente.html.
+ * Renderiza una tarjeta Open Graph (1200x630) desde su artboard HTML.
+ * Sin argumentos: assets/og/metrik-og.png desde scripts/og-fuente.html.
+ * Con argumentos: node scripts/render-og.mjs <fuente.html> <salida.png>
  *
  * Es la imagen que ven WhatsApp y LinkedIn al pegar el enlace. Si cambia el
  * gancho del hero, cambia el del artboard y se vuelve a correr esto:
@@ -23,7 +25,8 @@ const CHROME = process.env.CHROME_BIN
   || '/home/mauricio/.cache/ms-playwright/chromium-1234/chrome-linux64/chrome'
 const PORT = 9335
 const PROFILE = `${process.env.TMPDIR || '/tmp'}/metrik-og-profile`
-const SALIDA = resolve(DIR, 'assets/og/metrik-og.png')
+const FUENTE = resolve(DIR, process.argv[2] || 'scripts/og-fuente.html')
+const SALIDA = resolve(DIR, process.argv[3] || 'assets/og/metrik-og.png')
 
 const sleep = ms => new Promise(r => setTimeout(r, ms))
 
@@ -70,10 +73,14 @@ try {
 
   await send('Page.enable')
   await send('Runtime.enable')
-  await send('Page.navigate', { url: 'file://' + resolve(DIR, 'scripts/og-fuente.html') })
+  await send('Page.navigate', { url: 'file://' + FUENTE })
   await sleep(900)
 
   await send('Runtime.evaluate', { expression: 'document.fonts.ready', awaitPromise: true })
+  await send('Runtime.evaluate', {
+    expression: 'Promise.all([...document.images].map(i => i.decode().catch(() => {})))',
+    awaitPromise: true,
+  })
   await sleep(250)
 
   const { result } = await send('Runtime.evaluate', {
@@ -92,7 +99,7 @@ try {
   })
   mkdirSync(dirname(SALIDA), { recursive: true })
   writeFileSync(SALIDA, Buffer.from(shot.data, 'base64'))
-  console.log(`metrik-og.png  ${caja.w}x${caja.h}`)
+  console.log(`${SALIDA}  ${caja.w}x${caja.h}`)
 } finally {
   ws?.close()
   chrome.kill()

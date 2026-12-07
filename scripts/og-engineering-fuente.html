@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Fuente de la imagen Open Graph de MéTRIK Engineering Colombia</title>
+<!--
+  Artboard de 1200x630 del que sale assets/og/engineering-og-documentacion.png,
+  la tarjeta que ven WhatsApp y LinkedIn al pegar ingenieria.metrik.com.co/co.
+  No se sirve: es la fuente. Se renderiza con
+
+    node scripts/render-og.mjs scripts/og-engineering-fuente.html assets/og/engineering-og-documentacion.png
+
+  Sigue la portada de la pagina: fondo blanco, marca en texto con la linea pino,
+  la categoria en pino, el titular en grotesca y las laminas de una entrega real.
+  El titular es el mismo de la portada, no un copy nuevo. Si cambia alla, cambia
+  aqui. Si se cambia el nombre del PNG, WhatsApp vuelve a pedir la imagen.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@500&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #2b2b2b; }
+
+.og {
+  position: relative;
+  width: 1200px; height: 630px;
+  background: #FFFFFF; color: #191713;
+  font-family: 'Schibsted Grotesk', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+.og__texto {
+  position: absolute; left: 72px; top: 60px; bottom: 56px; width: 620px;
+  display: flex; flex-direction: column;
+}
+.og__marca {
+  align-self: flex-start;
+  font-size: 34px; letter-spacing: -.01em; white-space: nowrap;
+  border-bottom: 4px solid #0E5C43; padding-bottom: 5px;
+}
+.og__marca b { font-weight: 700; }
+.og__marca span { font-weight: 400; margin-left: .16em; }
+
+.og__categoria {
+  margin-top: 72px;
+  font-size: 22px; font-weight: 600; line-height: 1.35; color: #0E5C43;
+  max-width: 24em;
+}
+.og__titular {
+  margin-top: 22px;
+  font-size: 60px; font-weight: 700; line-height: 1.02; letter-spacing: -.035em;
+  white-space: nowrap;
+}
+.og__url {
+  margin-top: auto;
+  font-family: 'Martian Mono', monospace; font-weight: 500;
+  font-size: 17px; letter-spacing: .02em; color: #6E6A62;
+}
+
+/* Las laminas se salen por la derecha y por abajo, como la tira de la portada. */
+.og__lamina {
+  position: absolute; display: block;
+  width: 600px; height: auto;
+  border: 1px solid #D9D5CC; background: #fff;
+  box-shadow: 0 18px 40px -18px rgba(25,23,19,.28), 0 2px 6px rgba(25,23,19,.06);
+}
+.og__lamina--a { left: 730px; top: 64px; }
+.og__lamina--b { left: 800px; top: 372px; }
+</style>
+</head>
+<body>
+<div class="og" id="og">
+  <div class="og__texto">
+    <span class="og__marca"><b>MéTRIK</b><span>engineering</span></span>
+    <p class="og__categoria">Documentación técnica de fabricación y montaje. Colombia.</p>
+    <h1 class="og__titular">Ganaste el contrato.<br>La documentación la<br>hacemos nosotros.</h1>
+    <span class="og__url">ingenieria.metrik.com.co/co</span>
+  </div>
+  <img class="og__lamina og__lamina--a" src="../assets/engineering/muestra-plano-armado.webp" alt="">
+  <img class="og__lamina og__lamina--b" src="../assets/engineering/muestra-plano-general.webp" alt="">
+</div>
+</body>
+</html>

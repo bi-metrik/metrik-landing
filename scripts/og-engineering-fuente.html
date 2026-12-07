@@ -59,15 +59,18 @@ body { background: #2b2b2b; }
   font-size: 17px; letter-spacing: .02em; color: #6E6A62;
 }
 
-/* Las laminas se salen por la derecha y por abajo, como la tira de la portada. */
+/* El paquete: cuatro laminas de la misma entrega, en abanico. Se salen un
+   poco por la derecha y por abajo, como la tira de la portada. */
 .og__lamina {
   position: absolute; display: block;
-  width: 600px; height: auto;
+  width: 318px; height: auto;
   border: 1px solid #D9D5CC; background: #fff;
-  box-shadow: 0 18px 40px -18px rgba(25,23,19,.28), 0 2px 6px rgba(25,23,19,.06);
+  box-shadow: 0 14px 30px -14px rgba(25,23,19,.30), 0 2px 5px rgba(25,23,19,.07);
 }
-.og__lamina--a { left: 730px; top: 64px; }
-.og__lamina--b { left: 800px; top: 372px; }
+.og__lamina--a { left: 700px; top: 40px; }
+.og__lamina--b { left: 906px; top: 96px; }
+.og__lamina--c { left: 724px; top: 300px; }
+.og__lamina--d { left: 930px; top: 372px; }
 </style>
 </head>
 <body>
@@ -78,8 +81,10 @@ body { background: #2b2b2b; }
     <h1 class="og__titular">Ganaste el contrato.<br>La documentación la<br>hacemos nosotros.</h1>
     <span class="og__url">ingenieria.metrik.com.co/co</span>
   </div>
-  <img class="og__lamina og__lamina--a" src="../assets/engineering/muestra-plano-armado.webp" alt="">
-  <img class="og__lamina og__lamina--b" src="../assets/engineering/muestra-plano-general.webp" alt="">
+  <img class="og__lamina og__lamina--a" src="../assets/engineering/muestra-plano-general.webp" alt="">
+  <img class="og__lamina og__lamina--b" src="../assets/engineering/muestra-materiales-corte.webp" alt="">
+  <img class="og__lamina og__lamina--c" src="../assets/engineering/muestra-plano-armado.webp" alt="">
+  <img class="og__lamina og__lamina--d" src="../assets/engineering/muestra-fabricacion-oreja.webp" alt="">
 </div>
 </body>
 </html>

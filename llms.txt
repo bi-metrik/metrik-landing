@@ -5,11 +5,11 @@
 ## MéTRIK: automatización y rediseño de procesos con IA para empresas en Colombia
 
 - Página: https://metrik.com.co/
-- Qué es: una consultora colombiana que ordena y automatiza flujos de trabajo de empresas, con IA y sobre su propia plataforma, MéTRIK ONE. La fundó Mauricio Moreno. Trabaja con empresas en Colombia.
+- Qué es: una consultora colombiana que ordena y automatiza flujos de trabajo de empresas, con IA y sobre su propia plataforma, MéTRIK ONE. La fundó Mauricio Moreno. Trabaja con empresas en Colombia; con Clarity también atiende empresas de otros países de Latinoamérica, de forma remota.
 - Cuatro servicios: Clarity (rediseño y automatización de un flujo de trabajo a la vez, se cotiza por flujo), Valida (consulta de listas restrictivas para SARLAFT y SAGRILAFT, con reporte en PDF auditable; desde $150.000 al mes más IVA, en un paquete de 1.000 consultas al mes, a diciembre de 2026), Engineering (documentación técnica de fabricación y montaje: planos de taller y de montaje, procedimientos, planos récord y dossier de calidad, se cotiza por proyecto) y MéTRIK ONE (la plataforma donde queda funcionando lo que hacen; suscripción a software en la nube, con los primeros meses incluidos con Clarity).
 - Enlaces: https://metrik.com.co/clarity · https://valida.metrik.com.co/ · https://ingenieria.metrik.com.co/co · https://metrik.com.co/operamos-one
 - ¿MéTRIK es un software contable o un ERP? No. MéTRIK ONE llega hasta el resultado operativo: margen, utilidad y caja. La contabilidad, los impuestos y las declaraciones los sigue llevando el contador de la empresa con su sistema.
-- Países: Colombia.
+- Países: Colombia. Clarity también atiende, de forma remota, empresas de otros países de Latinoamérica.
 
 ## MéTRIK Clarity: rediseño y automatización de procesos para empresas en Colombia
 
@@ -17,11 +17,11 @@
 - Qué es: Clarity ordena y automatiza un flujo de trabajo de la empresa a la vez y lo deja funcionando en MéTRIK ONE, con margen y caja a la vista. Primero se rediseña el flujo y después se automatiza, porque automatizar un flujo desordenado lo empeora.
 - Para quién: el dueño o gerente de una empresa mediana, o pequeña ya consolidada, cuyo margen se conoce semanas después de cerrar un negocio, cuya información se digita dos o tres veces entre Excel, WhatsApp y el sistema contable, o que compró una herramienta o probó un agente de IA y el equipo siguió trabajando igual. No es para quien busca una aplicación a la medida ni un software contable.
 - Qué recibe: la radiografía (el dibujo del flujo de hoy y dónde se rompe, sin costo y sin obligación de contratar); si se sigue adelante, el flujo rediseñado y funcionando en MéTRIK ONE con etapas, responsables y controles, el registro desde WhatsApp, los números del flujo (margen, utilidad, efectivo y punto de equilibrio), capacitación del equipo y los meses de MéTRIK ONE incluidos, que quedan escritos en la propuesta.
-- Cómo se cotiza: por flujo, con un método de ocho variables que se puntúa después de la radiografía. A diciembre de 2026, un flujo vale desde $4.000.000 más IVA; el valor exacto lo fija la propuesta, según el alcance. La suscripción a MéTRIK ONE se cotiza y se factura aparte.
+- Cómo se cotiza: por flujo, con un método de ocho variables que se puntúa después de la radiografía. A diciembre de 2026, un flujo vale desde $4.000.000 más IVA; el valor exacto lo fija la propuesta, según el alcance. Ese valor es para empresas en Colombia; fuera de Colombia Clarity se cotiza en dólares, y el valor, la forma de pago y las condiciones del contrato llegan con la propuesta. La suscripción a MéTRIK ONE se cotiza y se factura aparte.
 - Pago: en seis cuotas mensuales, la primera al firmar. Si el contrato termina antes de la última cuota, se paga lo prestado hasta esa fecha. Factura electrónica de METRIK IA S.A.S. con el IVA discriminado.
 - Retorno por contrato: antes de cotizar se calcula en cuánto tiempo se recupera la inversión. El contrato fija el retorno proyectado y la línea base; si 12 meses después de aceptada la entrega del flujo el resultado medido queda por debajo, MéTRIK reembolsa hasta el 20 % de lo pagado por Clarity en ese proyecto, como tope único y total. Aplica cuando el equipo del cliente cumple su parte: operar el flujo como se capacitó, entregar a tiempo los datos pedidos y asistir a las sesiones de acompañamiento acordadas. Las condiciones completas están en la cláusula del contrato.
 - Plazos: la fecha de entrega depende del flujo y queda escrita en la propuesta. No hay un plazo general publicado.
-- Lo que no es: no es software contable ni ERP, no incluye desarrollo a la medida y un informe solo no cuenta como entrega. Clarity se presta hoy en Colombia.
+- Lo que no es: no es software contable ni ERP, no incluye desarrollo a la medida y un informe solo no cuenta como entrega. Clarity atiende empresas en Colombia y, de forma remota, en otros países de Latinoamérica. Fuera de Colombia, el retorno por contrato se define en la propuesta.
 
 ## MéTRIK Engineering: documentación técnica de fabricación y montaje en Colombia
 

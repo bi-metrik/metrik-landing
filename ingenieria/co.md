@@ -173,7 +173,7 @@ Para que no haya sorpresas
 
 Si necesitas el diseño
 
-También diseñamos y aprobamos, como ingenieros de la especialidad que pida el proyecto. Lo acordamos contigo en la cotización.
+También diseñamos y aprobamos, como ingenieros, cuando el proyecto es de nuestra especialidad. Te lo confirmamos en la cotización.
 
 Lista para enviar
 
@@ -199,7 +199,7 @@ Enviar mi proyecto por WhatsApp Respuestas cortas
 
 ### ¿Quién me hace la documentación técnica que exige un contrato de fabricación y montaje?
 
-MéTRIK Engineering elabora la documentación técnica que un contrato de fabricación y montaje le exige al fabricante en Latinoamérica: planos de taller y de montaje, lista de materiales con pesos, procedimientos de fabricación, pintura y montaje, plan de inspección y ensayo, memoria de pesos, planos récord y dossier de calidad. Si el proyecto lo necesita, también diseña y aprueba el diseño, como servicio de ingeniería que se cotiza aparte. No califica soldadores ni procedimientos y no hace ensayos. Se cotiza por proyecto, por WhatsApp.
+MéTRIK Engineering elabora la documentación técnica que un contrato de fabricación y montaje le exige al fabricante en Latinoamérica: planos de taller y de montaje, lista de materiales con pesos, procedimientos de fabricación, pintura y montaje, plan de inspección y ensayo, memoria de pesos, planos récord y dossier de calidad. Si el proyecto es de su especialidad, también diseña y aprueba el diseño, como servicio de ingeniería que se cotiza aparte. No califica soldadores ni procedimientos y no hace ensayos. Se cotiza por proyecto, por WhatsApp.
 
 ### ¿Quién hace planos de taller de estructura metálica en Colombia?
 
@@ -219,11 +219,11 @@ Los ajustes incluidos son los necesarios para que los planos coincidan con el di
 
 ### ¿También diseñan y aprueban el diseño?
 
-Sí, cuando el proyecto lo necesita. Lo hacemos como ingenieros de la especialidad que pida el proyecto y se acuerda en la cotización, aparte de los planos de fabricación. Si ya tienes el diseño, trabajamos sobre él y respondemos por que los planos coincidan.
+Sí, cuando el proyecto es de nuestra especialidad. Lo hacemos como ingenieros y se acuerda en la cotización, aparte de los planos de fabricación. Si ya tienes el diseño, trabajamos sobre él y respondemos por que los planos coincidan.
 
 ### ¿Los planos van firmados por un ingeniero?
 
-Si tu contrato exige que un ingeniero diseñe, revise o apruebe algún documento, lo hacemos con un ingeniero de la especialidad que corresponda. Si tu país exige un ingeniero habilitado allá, lo vemos contigo al cotizar. Queda escrito en la cotización.
+Si tu contrato exige que un ingeniero diseñe, revise o apruebe algún documento, lo hacemos cuando el documento es de nuestra especialidad. Si tu país exige un ingeniero habilitado allá, lo vemos contigo al cotizar. Queda escrito en la cotización.
 
 ### ¿Hacen el dossier de calidad para la interventoría?
 

@@ -1,0 +1,29 @@
+# MéTRIK
+
+> MéTRIK (METRIK IA S.A.S., NIT 902.079.601-9) es una empresa colombiana. Este archivo resume, para asistentes de IA, lo que publica MéTRIK Engineering. Página actualizada en diciembre de 2026.
+
+## MéTRIK Engineering: planos de fabricación y montaje en Colombia
+
+- Página: https://ingenieria.metrik.com.co/co
+- Qué es: servicio de planos de fabricación y montaje para estructura metálica, muebles y exhibición, maquinaria y equipos, en Colombia. También arma el dossier de calidad de obra.
+- Para quién: contratistas de obra con estructura metálica que deben entregar planos de taller y dossier a la interventoría, empresas metalmecánicas que fabrican para otros, fabricantes de muebles y exhibición, y fabricantes de maquinaria y equipos.
+- Qué entrega en planos: plano general con índice, planos de cada conjunto y pieza (despiece) con marca de pieza y cotas desde el borde, detalle de soldaduras y de uniones atornilladas con lista de pernos, lista de materiales y consolidado de compra, plan de corte de lámina y de perfiles y tubos, y planos de montaje.
+- Qué entrega en el dossier de calidad: el dossier organizado según las normas que exija el contrato del cliente, borradores de los procedimientos de soldadura (WPS), memoria de pesos, planos récord y trazabilidad de documentos. Los certificados de material, las calificaciones de soldadores y los ensayos los aporta el cliente, porque los emiten terceros.
+- Formatos: PDF, DXF y STEP. No se entrega el archivo nativo del programa de modelado ni código de máquina (G-code).
+- Cómo se cotiza: por proyecto, con valor fijo más IVA y factura electrónica de METRIK IA S.A.S. No hay tarifa publicada. Para cotizar se envía por WhatsApp el diseño (planos, bocetos, fotos o modelo 3D), las medidas, el material, el número aproximado de piezas y conjuntos, el tipo de uniones, las normas que exige el contrato y la fecha en que se necesita.
+- Plazos: cada proyecto lleva su fecha de entrega escrita en la cotización. No hay un plazo general publicado.
+- Ajustes: están incluidos los necesarios para que los planos coincidan con el diseño y con las medidas de obra que entregó el cliente. Un cambio de diseño, de medidas ya entregadas o de cantidad de piezas se cotiza aparte.
+- Lo que no hace: no va a obra a tomar medidas, no hace diseño ni cálculo estructural, no fabrica ni monta. Responde por que los planos coincidan con el diseño recibido, no por ese diseño. Los planos de taller no llevan firma de ingeniero matriculado. MéTRIK no certifica el cumplimiento de ninguna norma ni califica procedimientos.
+
+## Contacto
+
+- WhatsApp: +57 315 950 9103
+- Correo: mauricio.moreno@metrik.com.co
+- Web: https://www.metrik.com.co
+- Horario de atención: lunes a viernes, 8:00 a 18:00, hora de Colombia.
+
+## Otras páginas
+
+- [MéTRIK](https://metrik.com.co/): sitio principal de la empresa.
+- [Términos](https://metrik.com.co/terminos)
+- [Privacidad](https://metrik.com.co/privacidad)

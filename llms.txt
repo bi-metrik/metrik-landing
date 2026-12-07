@@ -26,6 +26,7 @@
 ## MéTRIK Engineering: documentación técnica de fabricación y montaje en Colombia
 
 - Página: https://ingenieria.metrik.com.co/co
+- Página completa en texto plano (Markdown): https://ingenieria.metrik.com.co/co.md
 - Qué es: MéTRIK Engineering elabora la documentación técnica que un contrato de fabricación y montaje le exige al fabricante en Colombia, de los planos de taller al dossier de calidad. El fabricante se dedica a fabricar y montar; la documentación la elabora MéTRIK con la información de su taller, y el fabricante la aprueba.
 - Documentos que elabora, en tres momentos. Antes de fabricar: reporte de inconsistencias de los planos de diseño, planos de taller y de montaje, lista de materiales con pesos teóricos, plan de corte y lista de compra en medidas comerciales. Para que aprueben el inicio: procedimiento de fabricación, procedimiento de pintura, procedimiento de montaje, plan de inspección y ensayo y borradores de los procedimientos de soldadura (WPS). Para cobrar y entregar: memoria de pesos y cuantificación de obra, planos récord, dossier de calidad y manual de mantenimiento de la protección anticorrosiva.
 - Para quién: la empresa que ganó un contrato o tiene un pedido y debe entregar la documentación técnica, pero no tiene un equipo de diseño de planta o lo tiene copado. Casos de uso de los planos: estructura metálica de obra, muebles y exhibición, maquinaria y equipos.

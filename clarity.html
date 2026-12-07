@@ -174,7 +174,8 @@
      Ver la seccion 5.4 de /privacidad y assets/consentimiento.js -->
 <script src="/assets/consentimiento.js" defer></script>
 
-<link rel="stylesheet" href="/assets/empresa.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -190,6 +191,26 @@
 </nav>
 
 <header class="hero hero--clarity" id="hero">
+  <div class="hero-logo">
+    <div class="logo logo--light">
+      <div class="hero-chars" id="hero-chars" aria-hidden="true">
+        <span class="hero-ch" data-at="0.00">M</span>
+        <span class="hero-ch" data-at="0.09">é</span>
+        <span class="hero-ch" data-at="0.18">T</span>
+        <span class="hero-ch" data-at="0.27">R</span>
+        <span class="hero-ch" data-at="0.34">I</span>
+        <span class="hero-ch" data-at="0.40">K</span>
+        <span class="hero-ch hero-ch--prod" data-at="0.50">clarity</span>
+      </div>
+      <div class="logo-line hero-track" id="hero-track">
+        <div class="hero-beam-trail" id="hero-trail"></div>
+        <div class="hero-beam-orb" id="hero-orb"></div>
+        <div class="hero-beam-tail" id="hero-tail"></div>
+        <div class="hero-beam-cone" id="hero-cone"></div>
+        <div class="hero-beam-glow" id="hero-glow"></div>
+      </div>
+    </div>
+  </div>
   <h1 class="hero-h1">Rediseñamos y automatizamos un flujo de trabajo de tu empresa a la vez</h1>
   <p class="hero-sub">Si no tienes claros tus números, casi nunca es un problema de contabilidad. La venta, el costo y el cobro quedaron anotados en sitios distintos, o no quedaron. Clarity toma un flujo, por ejemplo de la cotización al cobro, lo ordena contigo y lo deja funcionando en MéTRIK ONE. Desde ahí ves el margen de cada negocio sin esperar el cierre del mes.</p>
   <ul class="hero-puntos">
@@ -204,11 +225,56 @@
 
 <main id="contenido">
 
-<section class="bloque" id="para-quien">
-  <div class="bloque-in bloque-estrecho">
+<section class="questions" id="problema">
+  <div class="questions-split">
+    <div class="questions-col">
+      <div class="questions-pain fade-up">
+        <p class="pain-hook">Tu problema financiero no empezó en el cierre del mes.</p>
+      </div>
+      <div class="questions-transition fade-up">
+        <p class="transition-text">El caso cerró sin registrar el tiempo real.<br>El trabajo rehecho no quedó costeado.<br>El sobrecosto se aprobó por WhatsApp.</p>
+        <div class="transition-arrow" aria-hidden="true">&#8595;</div>
+      </div>
+      <div class="questions-closure fade-up">
+        <p class="closure-line">Tres meses después el margen no cuadra, y ya nadie sabe por qué.</p>
+        <a href="https://calendly.com/mauricio-moreno-metrik/30min" target="_blank" rel="noopener" class="closure-cta">Hablemos 30 minutos</a>
+      </div>
+    </div>
+    <div class="mockup-wrapper fade-up">
+      <a class="iphone-frame iphone-frame--link" href="/operamos-one" target="_blank" rel="noopener" aria-label="Ver demo interactivo de MéTRIK ONE">
+        <div class="iphone-notch"></div>
+        <img class="mockup-app-img" src="/assets/screenshots/mobile/01-numeros.png" alt="MéTRIK ONE, Mis Números desde el celular" loading="lazy" width="1170" height="2281">
+        <div class="iphone-home"></div>
+        <span class="iphone-frame-cta" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20" fill="currentColor"/></svg>
+          Toca para ver el demo
+        </span>
+      </a>
+      <div class="mockup-glow"></div>
+    </div>
+  </div>
+</section>
+
+<div class="transition-divider" aria-hidden="true"></div>
+
+<section class="bridge" id="dato-limpio">
+  <div class="bridge-split">
+    <div class="bridge-col">
+      <p class="bridge-statement fade-up">Un agente no limpia datos.<br>Los hereda.</p>
+      <span class="bridge-accent fade-up"></span>
+    </div>
+    <div class="bridge-lines fade-up">
+      <p class="bridge-line">Si tu agente lee archivos sueltos, correos y campos que cada quien llena distinto, <span class="bridge-action">responde con seguridad y responde mal.</span></p>
+      <p class="bridge-line">Por eso no limpiamos datos a mano una vez: <span class="bridge-action">cambiamos dónde nace el dato.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="bloque bloque--papel" id="para-quien">
+  <div class="bloque-in">
     <h2>Para quién es</h2>
     <p>Para el dueño o gerente de una empresa mediana, o pequeña ya consolidada, que reconoce alguna de estas situaciones:</p>
-    <ul class="lista">
+    <ul class="lista lista--tarjetas">
       <li>El margen de un negocio se conoce semanas después de cerrarlo, cuando ya no se puede corregir.</li>
       <li>La misma información se digita dos o tres veces, en Excel, en WhatsApp y en el sistema contable.</li>
       <li>Un sobrecosto se aprueba por chat y nadie lo registra.</li>
@@ -219,26 +285,26 @@
   </div>
 </section>
 
-<section class="bloque bloque--papel" id="que-es-un-flujo">
-  <div class="bloque-in bloque-estrecho">
+<section class="bloque" id="que-es-un-flujo">
+  <div class="bloque-in">
     <h2>Qué es un flujo</h2>
     <p>Un flujo de trabajo es todo lo que pasa entre un hecho que se repite en tu empresa y su resultado. Por ejemplo: un cliente pide una cotización y, varias etapas después, la empresa cobra.</p>
     <p>Para nosotros un flujo tiene cuatro cosas:</p>
-    <ol class="pasos">
+    <ol class="pasos pasos--cuatro">
       <li><strong>Algo que lo inicia.</strong> Un cliente escribe, llega un pedido, un técnico recibe un caso.</li>
       <li><strong>Etapas que todos los negocios recorren.</strong> Se ven en MéTRIK ONE.</li>
       <li><strong>Un resultado que se puede medir.</strong> La empresa entrega algo o recibe algo: un servicio prestado, una factura cobrada.</li>
-      <li><strong>Datos limpios sin trabajo extra.</strong> Al recorrer las etapas, el flujo deja registrados el margen, la utilidad y la caja. Nadie los transcribe.</li>
+      <li><span class="pasos-etiqueta">AQUÍ NACE EL DATO LIMPIO</span><strong>Datos limpios sin trabajo extra.</strong> Al recorrer las etapas, el flujo deja registrados el margen, la utilidad y la caja. Nadie los transcribe.</li>
     </ol>
   </div>
 </section>
 
-<section class="bloque" id="que-recibes">
-  <div class="bloque-in bloque-estrecho">
+<section class="bloque bloque--oscuro" id="que-recibes">
+  <div class="bloque-in">
     <h2>Qué recibes</h2>
     <p>Primero, la radiografía. Dibujamos contigo el flujo de hoy y dónde se rompe, sin costo, sin obligación de contratar y antes de hablar de precio. Después de la reunión recibes una página con ese dibujo y el camino que recomendamos, junto con la propuesta. La hacemos cuando, después de la primera conversación, vemos que te podemos ayudar.</p>
     <p>Si seguimos adelante, recibes:</p>
-    <ul class="lista">
+    <ul class="lista lista--tarjetas">
       <li>El flujo rediseñado y funcionando en MéTRIK ONE, con sus etapas, sus responsables y los controles que impiden avanzar cuando falta un dato, un documento, un cobro o una aprobación.</li>
       <li>El registro desde donde tu equipo ya trabaja. Casi siempre es WhatsApp: horas, gastos y notas en lenguaje natural.</li>
       <li>Los números de ese flujo: margen, utilidad, efectivo y punto de equilibrio, calculados con lo que el flujo registra.</li>
@@ -249,10 +315,10 @@
   </div>
 </section>
 
-<section class="bloque bloque--papel" id="como-trabajamos">
-  <div class="bloque-in bloque-estrecho">
+<section class="bloque" id="como-trabajamos">
+  <div class="bloque-in">
     <h2>Cómo trabajamos</h2>
-    <ol class="pasos">
+    <ol class="pasos pasos--seis">
       <li><strong>Conversación de 30 minutos, sin costo.</strong> Nos cuentas qué flujo te está costando más. Si no te podemos ayudar, te lo decimos ahí.</li>
       <li><strong>Radiografía, sin costo.</strong> Dibujamos contigo el flujo de hoy y dónde se rompe.</li>
       <li><strong>Propuesta de un solo flujo.</strong> Trae el alcance, el valor, la fecha de arranque y la de entrega. Cuando la radiografía encuentra varios flujos, proponemos el que más retorno deja y nombramos los demás como lo que sigue.</li>
@@ -264,13 +330,13 @@
   </div>
 </section>
 
-<section class="bloque" id="cotizacion">
+<section class="bloque bloque--papel" id="cotizacion">
   <div class="bloque-in bloque-estrecho">
     <h2>Cómo se cotiza y cómo se paga</h2>
     <p>Cada flujo se cotiza por separado. No vendemos horas ni paquetes de varios flujos.</p>
     <p>El valor sale de un método con ocho variables que miden el tamaño del flujo: sus etapas, los roles de tu empresa que intervienen, los puntos donde se registra información fuera de la oficina, los sistemas ajenos con los que se conecta, los controles que bloquean el avance, las sedes, los casos que pasan por el flujo cada mes y los usuarios que lo gestionan. Lo puntuamos después de la radiografía, así que el precio llega con la propuesta.</p>
     <p>El valor es fijo para el alcance escrito en la propuesta. Una etapa nueva, o un inicio distinto del flujo, se cotiza aparte.</p>
-    <p><strong>A diciembre de 2026, un flujo vale desde $4.000.000 más IVA.</strong> El valor exacto lo fija la propuesta, después de la radiografía, según el alcance.</p>
+    <p class="precio-destacado"><strong>A diciembre de 2026, un flujo vale desde <span class="precio-cifra">$4.000.000 más IVA.</span></strong> El valor exacto lo fija la propuesta, después de la radiografía, según el alcance.</p>
     <p>Para cotizar necesitamos:</p>
     <ul class="lista">
       <li>Qué flujo quieres ordenar y qué lo inicia.</li>
@@ -284,7 +350,7 @@
   </div>
 </section>
 
-<section class="bloque bloque--papel" id="retorno-por-contrato">
+<section class="bloque bloque--oscuro" id="retorno-por-contrato">
   <div class="bloque-in bloque-estrecho">
     <h2>Retorno por contrato</h2>
     <p>Antes de cotizar calculamos en cuánto tiempo se recupera lo que inviertes. Si no se recupera en un plazo razonable, te lo decimos y no seguimos.</p>
@@ -294,7 +360,102 @@
   </div>
 </section>
 
-<section class="bloque" id="que-no-es">
+<section class="stack-bridge" id="lo-que-ya-tienes">
+  <div class="stack-bridge-inner fade-up">
+    <p class="stack-bridge-eyebrow">LO QUE YA TIENES</p>
+    <p class="stack-bridge-question">No venimos a reemplazar tus sistemas.</p>
+    <p class="stack-bridge-answer-main"><strong>Venimos a que dejen de estar desconectados.</strong><br>El problema casi nunca es que falte una herramienta.<br>Es la persona que copia y pega entre una y otra.</p>
+    <p class="stack-bridge-answer-secondary">Lo que funciona se queda. El flujo reestructurado queda viviendo en <span class="stack-bridge-brand">MéTRIK ONE®</span>.</p>
+    <div class="stack-bridge-arrow" aria-hidden="true">
+      <svg width="14" height="38" viewBox="0 0 14 38" fill="none"><path d="M7 0 L7 30" stroke="#0E5C43" stroke-width="1.5" stroke-linecap="round"/><path d="M2 25 L7 32 L12 25" stroke="#0E5C43" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+    </div>
+  </div>
+</section>
+
+<section class="product" id="producto">
+  <div class="product-header">
+    <div class="product-lockup" data-lockup-beam="one" aria-hidden="true">
+      <div class="lockup">
+        <div class="lockup-chars">
+          <span class="lockup-ch lockup-ch-marca" data-at="0.00">M</span>
+          <span class="lockup-ch lockup-ch-marca" data-at="0.11">é</span>
+          <span class="lockup-ch lockup-ch-marca" data-at="0.20">T</span>
+          <span class="lockup-ch lockup-ch-marca" data-at="0.29">R</span>
+          <span class="lockup-ch lockup-ch-marca" data-at="0.37">I</span>
+          <span class="lockup-ch lockup-ch-marca" data-at="0.43">K</span>
+          <div class="lockup-prod-wrap">
+            <div class="lockup-destello-wrap"><div class="lockup-destello"></div><div class="lockup-destello-ring"></div></div>
+            <span class="lockup-prod-text">one</span>
+          </div>
+        </div>
+        <div class="lockup-beam-track">
+          <div class="lockup-beam-trail"></div>
+          <div class="lockup-beam-orb"></div>
+          <div class="lockup-beam-tail"></div>
+          <div class="lockup-beam-cone"></div>
+          <div class="lockup-beam-glow"></div>
+        </div>
+      </div>
+    </div>
+    <p class="product-headline fade-up">El flujo no queda en un documento. Queda corriendo.</p>
+    <p class="product-desc fade-up">Aquí el flujo tiene sus compuertas y cada negocio su etapa. Tú no compras módulos: compras que tu flujo funcione.</p>
+    <div class="product-pantallas fade-up">
+      <figure class="pantalla">
+        <img src="/assets/screenshots/one-flujo.webp"
+             srcset="/assets/screenshots/one-flujo-720.webp 720w, /assets/screenshots/one-flujo.webp 1155w"
+             sizes="(min-width: 1180px) 500px, (min-width: 900px) 44vw, calc(100vw - 32px)"
+             alt="Flujo de una línea de negocio en MéTRIK ONE: etapas Brief inicial, Propuesta comercial y Diseño y validación, cada una con sus compuertas de datos y documentos"
+             width="1155" height="1470" loading="lazy" decoding="async">
+        <figcaption>EL FLUJO: CADA ETAPA CON SUS COMPUERTAS</figcaption>
+      </figure>
+      <figure class="pantalla">
+        <img src="/assets/screenshots/one-negocio.webp"
+             srcset="/assets/screenshots/one-negocio-720.webp 720w, /assets/screenshots/one-negocio.webp 1338w"
+             sizes="(min-width: 1180px) 565px, (min-width: 900px) 49vw, calc(100vw - 32px)"
+             alt="Un negocio en MéTRIK ONE: su etapa actual, la persona responsable, la compuerta pendiente y la actividad del equipo"
+             width="1338" height="1508" loading="lazy" decoding="async">
+        <figcaption>UN NEGOCIO: QUIÉN RESPONDE Y QUÉ FALTA</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="projects-section" id="no-hacemos">
+  <div class="projects-inner">
+    <p class="projects-bridge fade-up">No es contabilidad. No es ERP.</p>
+    <h2 class="projects-headline projects-headline--grande fade-up">Cuatro cosas que no hacemos.</h2>
+    <p class="projects-desc fade-up">Decir que no a tiempo es parte de lo que compras:</p>
+    <div class="projects-capabilities fade-up">
+
+      <div class="projects-cap">
+        <div class="projects-cap-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5" fill="#191713"/><rect x="13" y="3" width="8" height="8" rx="1.5" stroke="#6E6A62" stroke-width="1.75" fill="none"/><rect x="3" y="13" width="8" height="8" rx="1.5" stroke="#6E6A62" stroke-width="1.75" fill="none"/><rect x="13" y="13" width="8" height="8" rx="1.5" fill="#0E5C43"/></svg></div>
+        <div class="projects-cap-name">No somos una agencia de automatizaciones</div>
+        <div class="projects-cap-text">No conectamos herramientas encima de un flujo roto. Si el flujo está mal, automatizarlo lo empeora.</div>
+      </div>
+
+      <div class="projects-cap">
+        <div class="projects-cap-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L4 6v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V6l-8-4z" stroke="#191713" stroke-width="1.75" fill="none"/><path d="M9 12l2 2 4-4" stroke="#0E5C43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="projects-cap-name">No somos software contable</div>
+        <div class="projects-cap-text">No calculamos impuestos, no presentamos declaraciones y no reemplazamos a tu contador. Llegamos hasta el resultado operativo.</div>
+      </div>
+
+      <div class="projects-cap">
+        <div class="projects-cap-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="12" r="3" stroke="#191713" stroke-width="1.75" fill="none"/><circle cx="18" cy="12" r="3" stroke="#191713" stroke-width="1.75" fill="none"/><path d="M9 12h6" stroke="#0E5C43" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <div class="projects-cap-name">No vendemos licencias</div>
+        <div class="projects-cap-text">Si el flujo de trabajo no queda funcionando, el software no sirvió de nada. La licencia es consecuencia del resultado, no el producto.</div>
+      </div>
+
+      <div class="projects-cap">
+        <div class="projects-cap-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M5 19l3-3M16 8l3-3" stroke="#191713" stroke-width="1.75" stroke-linecap="round"/><circle cx="12" cy="12" r="3" fill="#0E5C43"/></svg></div>
+        <div class="projects-cap-name">No hacemos desarrollo por encargo</div>
+        <div class="projects-cap-text">Si lo que necesitas es una aplicación a la medida, no somos nosotros. Preferimos decírtelo en la primera llamada.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="bloque bloque--papel bloque--continuo" id="que-no-es">
   <div class="bloque-in bloque-estrecho">
     <h2>Lo que Clarity no es</h2>
     <p>Automatizamos después de ordenar el flujo, nunca encima del desorden. Y trabajamos un flujo, lo dejamos funcionando y seguimos con el siguiente solo si tú quieres.</p>
@@ -444,27 +605,5 @@
   </div>
 </footer>
 
-<script>
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 80) nav.classList.add('scrolled');
-  else nav.classList.remove('scrolled');
-}, { passive: true });
-
-if ('IntersectionObserver' in window) {
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
-    });
-  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
-  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
-} else {
-  document.querySelectorAll('.fade-up').forEach(el => el.classList.add('visible'));
-}
-
-/* Preguntas frecuentes: el HTML las trae abiertas (se leen sin JavaScript); aqui se pliegan */
-document.querySelectorAll('.faq details').forEach(d => d.removeAttribute('open'));
-
-</script>
 </body>
 </html>

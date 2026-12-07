@@ -70,7 +70,7 @@ Los certificados de material, las calificaciones de soldadores, los informes de 
 
 Lo que queda por fuera
 
-No calculamos ni firmamos el diseño estructural. No calificamos soldadores ni procedimientos, ni hacemos ensayos. No medimos en obra. No elaboramos los planes de seguridad y salud en el trabajo, de manejo ambiental ni de izaje. MéTRIK no está certificada en normas de soldadura: elabora y ordena la documentación de tu obra.
+No calificamos soldadores ni procedimientos, ni hacemos ensayos. No medimos en obra. No elaboramos los planes de seguridad y salud en el trabajo, de manejo ambiental ni de izaje. MéTRIK no está certificada en normas de soldadura: elabora y ordena la documentación de tu obra.
 
 Lo que recibes
 
@@ -167,13 +167,13 @@ Para que no haya sorpresas
 ## Lo que no hacemos
 
 - No vamos a obra ni tomamos medidas. Las medidas las entregas tú, por escrito.
-- No hacemos el diseño ni el cálculo estructural. Dibujamos lo que el diseño ya define y respondemos por que los planos coincidan con él. No respondemos por el diseño que recibimos.
+- El diseño no va incluido en los planos de fabricación. Dibujamos lo que el diseño ya define y respondemos por que los planos coincidan con él. Si necesitas que lo diseñemos o lo aprobemos, se cotiza aparte.
 - No fabricamos ni montamos.
 - No entregamos el archivo nativo del modelo. Entregamos PDF, DXF y STEP.
 
-Quién firma qué
+Si necesitas el diseño
 
-En el rótulo de los planos MéTRIK aparece como quien elaboró los planos de taller.
+También diseñamos y aprobamos, como ingenieros. Lo acordamos contigo en la cotización.
 
 Lista para enviar
 
@@ -199,7 +199,7 @@ Enviar mi proyecto por WhatsApp Respuestas cortas
 
 ### ¿Quién me hace la documentación técnica que exige un contrato de fabricación y montaje?
 
-MéTRIK Engineering elabora la documentación técnica que un contrato de fabricación y montaje le exige al fabricante en Latinoamérica: planos de taller y de montaje, lista de materiales con pesos, procedimientos de fabricación, pintura y montaje, plan de inspección y ensayo, memoria de pesos, planos récord y dossier de calidad. No hace el cálculo estructural, no califica soldadores ni procedimientos y no hace ensayos. Se cotiza por proyecto, por WhatsApp.
+MéTRIK Engineering elabora la documentación técnica que un contrato de fabricación y montaje le exige al fabricante en Latinoamérica: planos de taller y de montaje, lista de materiales con pesos, procedimientos de fabricación, pintura y montaje, plan de inspección y ensayo, memoria de pesos, planos récord y dossier de calidad. Si el proyecto lo necesita, también diseña y aprueba el diseño, como servicio de ingeniería que se cotiza aparte. No califica soldadores ni procedimientos y no hace ensayos. Se cotiza por proyecto, por WhatsApp.
 
 ### ¿Quién hace planos de taller de estructura metálica en Colombia?
 
@@ -217,13 +217,13 @@ Trabajamos para la fecha que tú necesitas. Nos la dices al escribirnos, ponemos
 
 Los ajustes incluidos son los necesarios para que los planos coincidan con el diseño y con las medidas de obra que nos entregaste, y se hacen contigo por WhatsApp mientras avanzamos. Un cambio de diseño, de medidas ya entregadas o de cantidad de piezas se cotiza aparte antes de hacerlo.
 
-### ¿Hacen el cálculo estructural?
+### ¿También diseñan y aprueban el diseño?
 
-No. El servicio de planos de fabricación no incluye diseño ni cálculo estructural. Respondemos por que los planos coincidan con el diseño que recibimos, no por ese diseño.
+Sí, cuando el proyecto lo necesita. Lo hacemos como ingenieros y se acuerda en la cotización, aparte de los planos de fabricación. Si ya tienes el diseño, trabajamos sobre él y respondemos por que los planos coincidan.
 
 ### ¿Los planos van firmados por un ingeniero?
 
-Los planos de taller llevan a MéTRIK como quien los elaboró. Si tu contrato exige la firma de un ingeniero matriculado sobre algún documento, dínoslo al cotizar.
+Si tu contrato exige que un ingeniero diseñe, revise o apruebe algún documento, lo hacemos. Dínoslo al cotizar y queda escrito en la cotización.
 
 ### ¿Hacen el dossier de calidad para la interventoría?
 

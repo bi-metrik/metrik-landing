@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Fuente de la imagen Open Graph de metrik.com.co/clarity</title>
+<!--
+  Artboard de 1200x630 del que sale assets/og/clarity-og.png. Familia «Producto»
+  de la estrategia de tarjetas (2026-12-07): lockup oficial, frase canonica y
+  dominio, todo en el cuadrado central que WhatsApp usa de miniatura.
+
+    node scripts/render-og.mjs scripts/og-clarity-fuente.html assets/og/clarity-og.png
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400&family=Martian+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #2b2b2b; }
+.og {
+  width: 1200px; height: 630px; background: #191713; overflow: hidden;
+  position: relative; display: flex; flex-direction: column; align-items: center;
+  padding-top: 176px; text-align: center;
+}
+.og__marca { width: 524px; height: auto; display: block; }
+.og__titular {
+  font-family: 'Newsreader', Georgia, serif; font-weight: 400;
+  font-variation-settings: 'opsz' 72;
+  font-size: 50px; line-height: 1.14; color: #F3F1EC; margin-top: 52px;
+}
+.og__url {
+  font-family: 'Martian Mono', monospace; font-size: 20px; color: #6FB89D;
+  position: absolute; left: 0; right: 0; bottom: 54px;
+}
+</style>
+</head>
+<body>
+<div class="og" id="og">
+  <img class="og__marca" src="../assets/marca/negativo-clarity.svg" alt="MéTRIK clarity">
+  <h1 class="og__titular">Claridad para decidir</h1>
+  <p class="og__url">metrik.com.co/clarity</p>
+</div>
+</body>
+</html>

@@ -5,11 +5,11 @@
 ## MéTRIK: automatización y rediseño de procesos con IA para empresas en Colombia
 
 - Página: https://metrik.com.co/
-- Qué es: una consultora colombiana que ordena y automatiza flujos de trabajo de empresas, con IA y sobre su propia plataforma, MéTRIK ONE. La fundó Mauricio Moreno. Trabaja con empresas en Colombia; con Clarity también atiende empresas de otros países de Latinoamérica, de forma remota.
+- Qué es: una consultora colombiana que ordena y automatiza flujos de trabajo de empresas, con IA y sobre su propia plataforma, MéTRIK ONE. La fundó Mauricio Moreno. Trabaja con empresas en Colombia; con Clarity y Engineering también atiende empresas de otros países de Latinoamérica, de forma remota.
 - Cuatro servicios: Clarity (rediseño y automatización de un flujo de trabajo a la vez, se cotiza por flujo), Valida (consulta de listas restrictivas para SARLAFT y SAGRILAFT, con reporte en PDF auditable; desde $150.000 al mes más IVA, en un paquete de 1.000 consultas al mes, a diciembre de 2026), Engineering (documentación técnica de fabricación y montaje: planos de taller y de montaje, procedimientos, planos récord y dossier de calidad, se cotiza por proyecto) y MéTRIK ONE (la plataforma donde queda funcionando lo que hacen; suscripción a software en la nube, con los primeros meses incluidos con Clarity).
 - Enlaces: https://metrik.com.co/clarity · https://valida.metrik.com.co/ · https://ingenieria.metrik.com.co/co · https://metrik.com.co/operamos-one
 - ¿MéTRIK es un software contable o un ERP? No. MéTRIK ONE llega hasta el resultado operativo: margen, utilidad y caja. La contabilidad, los impuestos y las declaraciones los sigue llevando el contador de la empresa con su sistema.
-- Países: Colombia. Clarity también atiende, de forma remota, empresas de otros países de Latinoamérica.
+- Países: Colombia. Clarity y Engineering también atienden, de forma remota, empresas de otros países de Latinoamérica.
 
 ## MéTRIK Clarity: rediseño y automatización de procesos para empresas en Colombia
 
@@ -23,11 +23,11 @@
 - Plazos: la fecha de entrega depende del flujo y queda escrita en la propuesta. No hay un plazo general publicado.
 - Lo que no es: no es software contable ni ERP, no incluye desarrollo a la medida y un informe solo no cuenta como entrega. Clarity atiende empresas en Colombia y, de forma remota, en otros países de Latinoamérica. Fuera de Colombia, el retorno por contrato se define en la propuesta.
 
-## MéTRIK Engineering: documentación técnica de fabricación y montaje en Colombia
+## MéTRIK Engineering: documentación técnica de fabricación y montaje en Latinoamérica
 
 - Página: https://ingenieria.metrik.com.co/co
 - Página completa en texto plano (Markdown): https://ingenieria.metrik.com.co/co.md
-- Qué es: MéTRIK Engineering elabora la documentación técnica que un contrato de fabricación y montaje le exige al fabricante en Colombia, de los planos de taller al dossier de calidad. El fabricante se dedica a fabricar y montar; la documentación la elabora MéTRIK con la información de su taller, y el fabricante la aprueba.
+- Qué es: MéTRIK Engineering elabora la documentación técnica que un contrato de fabricación y montaje le exige al fabricante en Latinoamérica, de los planos de taller al dossier de calidad. El fabricante se dedica a fabricar y montar; la documentación la elabora MéTRIK con la información de su taller, y el fabricante la aprueba.
 - Documentos que elabora, en tres momentos. Antes de fabricar: reporte de inconsistencias de los planos de diseño, planos de taller y de montaje, lista de materiales con pesos teóricos, plan de corte y lista de compra en medidas comerciales. Para que aprueben el inicio: procedimiento de fabricación, procedimiento de pintura, procedimiento de montaje, plan de inspección y ensayo y borradores de los procedimientos de soldadura (WPS). Para cobrar y entregar: memoria de pesos y cuantificación de obra, planos récord, dossier de calidad y manual de mantenimiento de la protección anticorrosiva.
 - Para quién: la empresa que ganó un contrato o tiene un pedido y debe entregar la documentación técnica, pero no tiene un equipo de diseño de planta o lo tiene copado. Casos de uso de los planos: estructura metálica de obra, muebles y exhibición, maquinaria y equipos.
 - Qué entrega en planos: plano general con los conjuntos marcados e índice de planos; planos de cada conjunto, subconjunto y pieza con cotas tomadas desde el borde; detalle de soldadura y de uniones; lista de materiales y consolidado de compra en medidas comerciales; plan de corte de lámina para láser o plasma CNC; y planos de montaje.
